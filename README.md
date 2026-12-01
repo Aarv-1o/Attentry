@@ -5,6 +5,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/Aarv-1o/Attentry)](https://github.com/Aarv-1o/Attentry/stargazers)
 [![MIT licence](https://img.shields.io/github/license/Aarv-1o/Attentry)](LICENSE)
 [![Aarv-1o/Attentry MCP server](https://glama.ai/mcp/servers/Aarv-1o/Attentry/badges/score.svg)](https://glama.ai/mcp/servers/Aarv-1o/Attentry)
+[![M8ven Score](https://m8ven.ai/badge/mcp/aarv-1o-attentry-1b1z7v?v=69f0805123791afffe3de5f039aac1fd)](https://m8ven.ai/mcp/aarv-1o-attentry-1b1z7v?s=readme)
 
 **Your AI writes the code. Attentry checks it, without AI.**
 
